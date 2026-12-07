@@ -1,6 +1,6 @@
 # Cobertura de identificadores externos · 3cat
 
-Generado el 2026-11-30 a partir de `3cat.csv` con `IdsBuilder`.
+Generado el 2026-12-07 a partir de `3cat.csv` con `IdsBuilder`.
 Fuente de los identificadores: Wikidata (CC0), leída a través de los artículos de Wikipedia y del identificador de la ficha del programa («P10356»).
 
 ## Totales
@@ -162,5 +162,5 @@ El título del catálogo se busca en la Wikipedia catalana; si no aparece, el t�
 
 Un año que no coincide no resta: la fecha del catálogo es la de alta en 3Cat, no la de estreno.
 
-Tiempo del volcado: 0:00.
+Tiempo del volcado: 0:01.
 
